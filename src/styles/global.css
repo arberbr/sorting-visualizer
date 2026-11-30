@@ -54,13 +54,13 @@ button {
   cursor: pointer;
 }
 
-button:hover:not(:disabled) {
-  border-color: var(--c-accent);
-}
-
 button:disabled {
   opacity: 0.4;
   cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  border-color: var(--c-accent);
 }
 
 button[aria-pressed="true"] {
